@@ -1,7 +1,7 @@
 # Hi, I'm Ilwaad 👋
 
 Master's student in **Applied Robotics** at NMBU (Norwegian University of Life Sciences), based in Oslo.
-I like building things that move — and writing the code and data analysis behind them.
+I like building things that move and writing the code and data analysis behind them.
 
 - 🎓 4th year, M.Sc. Applied Robotics (graduating 2028)
 - 🤖 Interested in robotics, automation, data and AI
